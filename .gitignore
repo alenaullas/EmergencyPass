@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Databases and SQLite WAL files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Build artifacts
+dist/
+shared/dist/
+server/dist/
+client/dist/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
